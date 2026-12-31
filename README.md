@@ -1,5 +1,8 @@
 # SmartRoute-Riga
 
+![Smart project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/Smart-cover.svg)
+
+
 ### An Explainable Machine Learning Framework for Short-Term Public Transport Demand Forecasting and Operational Planning in Riga
 
 **An applied machine learning research project using real public transport data from Riga, Latvia.**
@@ -118,7 +121,12 @@ The final selected model was refitted using the training and validation periods,
 <details>
 <summary>View Actual vs Predicted</summary>
 
+<details>
+<summary>Actual vs Predicted</summary>
+
 ![Actual vs Predicted](reports/figures/actual_vs_predicted.png)
+
+</details>
 
 </details>
 
@@ -129,7 +137,12 @@ This chart compares observed QR validation counts with the model's predictions o
 <details>
 <summary>View Prediction Error Distribution</summary>
 
+<details>
+<summary>Prediction Error Distribution</summary>
+
 ![Prediction Error Distribution](reports/figures/prediction_error_distribution.png)
+
+</details>
 
 </details>
 
@@ -140,7 +153,12 @@ This visualisation examines the distribution of prediction errors and helps iden
 <details>
 <summary>View MAE by Hour</summary>
 
+<details>
+<summary>MAE by Hour</summary>
+
 ![MAE by Hour](reports/figures/mae_by_hour.png)
+
+</details>
 
 </details>
 
@@ -151,7 +169,12 @@ This chart compares model error across different hours of the day.
 <details>
 <summary>View MAE by Transport</summary>
 
+<details>
+<summary>MAE by Transport</summary>
+
 ![MAE by Transport](reports/figures/mae_by_transport.png)
+
+</details>
 
 </details>
 
