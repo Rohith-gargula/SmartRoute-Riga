@@ -115,25 +115,45 @@ The final selected model was refitted using the training and validation periods,
 
 ### Actual vs Predicted Values
 
+<details>
+<summary>View Actual vs Predicted</summary>
+
 ![Actual vs Predicted](reports/figures/actual_vs_predicted.png)
+
+</details>
 
 This chart compares observed QR validation counts with the model's predictions on the test data.
 
 ### Prediction Error Distribution
 
+<details>
+<summary>View Prediction Error Distribution</summary>
+
 ![Prediction Error Distribution](reports/figures/prediction_error_distribution.png)
+
+</details>
 
 This visualisation examines the distribution of prediction errors and helps identify the spread of model deviations.
 
 ### MAE by Hour
 
+<details>
+<summary>View MAE by Hour</summary>
+
 ![MAE by Hour](reports/figures/mae_by_hour.png)
+
+</details>
 
 This chart compares model error across different hours of the day.
 
 ### MAE by Transport Mode
 
+<details>
+<summary>View MAE by Transport</summary>
+
 ![MAE by Transport](reports/figures/mae_by_transport.png)
+
+</details>
 
 This chart compares prediction error across buses, trolleybuses and trams.
 
